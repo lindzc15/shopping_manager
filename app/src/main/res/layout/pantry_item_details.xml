@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PantryItemDetails">
+
+    <EditText
+        android:id="@+id/pantry_quantity_input"
+        android:layout_width="83dp"
+        android:layout_height="51dp"
+        android:layout_marginStart="8dp"
+        android:autofillHints=""
+        android:ems="10"
+        android:enabled="false"
+        android:inputType="number|numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/pantry_quantity_label"
+        app:layout_constraintStart_toEndOf="@+id/pantry_quantity_label"
+        tools:ignore="LabelFor" />
+
+    <TextView
+        android:id="@+id/pantry_details_title"
+        android:layout_width="252dp"
+        android:layout_height="49dp"
+        android:layout_marginStart="76dp"
+        android:layout_marginTop="84dp"
+        android:text="Item Details"
+        android:textAlignment="center"
+        android:textColor="#12553F"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:typeface="normal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/pantry_item_input"
+        android:layout_width="211dp"
+        android:layout_height="38dp"
+        android:layout_marginStart="52dp"
+        android:autofillHints=""
+        android:ems="10"
+        android:enabled="false"
+        android:inputType="text"
+        app:layout_constraintBottom_toBottomOf="@+id/pantry_item_label"
+        app:layout_constraintStart_toEndOf="@+id/pantry_item_label"
+        tools:ignore="LabelFor" />
+
+    <TextView
+        android:id="@+id/pantry_quantity_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:text="Quantity"
+        android:textColor="#12553F"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/pantry_item_label"
+        app:layout_constraintTop_toBottomOf="@+id/pantry_item_label"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:id="@+id/pantry_units_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Units"
+        android:textColor="#12553F"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/pantry_quantity_input"
+        app:layout_constraintStart_toEndOf="@+id/pantry_quantity_input"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/pantry_delete_btn"
+        android:layout_width="120dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="156dp"
+        android:backgroundTint="#12553F"
+        android:text="Delete"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pantry_edit_btn"
+        tools:ignore="HardcodedText" />
+
+    <EditText
+        android:id="@+id/pantry_expiration_input"
+        android:layout_width="211dp"
+        android:layout_height="45dp"
+        android:autofillHints=""
+        android:ems="10"
+        android:enabled="false"
+        android:inputType="datetime|date"
+        app:layout_constraintBottom_toBottomOf="@+id/pantry_expiration_label"
+        app:layout_constraintStart_toStartOf="@+id/pantry_category_input"
+        tools:ignore="LabelFor" />
+
+    <Button
+        android:id="@+id/pantry_save_btn"
+        android:layout_width="120dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="76dp"
+        android:backgroundTint="#12553F"
+        android:enabled="false"
+        android:text="Save"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@+id/pantry_edit_btn"
+        app:layout_constraintTop_toTopOf="@+id/pantry_edit_btn" />
+
+    <TextView
+        android:id="@+id/pantry_item_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="68dp"
+        android:layout_marginTop="56dp"
+        android:text="Item"
+        android:textColor="#12553F"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pantry_details_title"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/pantry_edit_btn"
+        android:layout_width="120dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="60dp"
+        android:backgroundTint="#12553F"
+        android:text="Edit"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pantry_expiration_label" />
+
+    <TextView
+        android:id="@+id/pantry_category_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="56dp"
+        android:text="Category"
+        android:textColor="#12553F"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/pantry_quantity_label"
+        app:layout_constraintTop_toBottomOf="@+id/pantry_quantity_label"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/pantry_detail_back_btn"
+        android:layout_width="117dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#12553F"
+        android:text="Back"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="HardcodedText" />
+
+    <EditText
+        android:id="@+id/pantry_category_input"
+        android:layout_width="211dp"
+        android:layout_height="38dp"
+        android:autofillHints=""
+        android:ems="10"
+        android:enabled="false"
+        android:inputType="text"
+        app:layout_constraintBottom_toBottomOf="@+id/pantry_category_label"
+        app:layout_constraintStart_toStartOf="@+id/pantry_item_input"
+        tools:ignore="LabelFor" />
+
+    <EditText
+        android:id="@+id/pantry_units_input"
+        android:layout_width="98dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:autofillHints=""
+        android:ems="10"
+        android:enabled="false"
+        android:inputType="text"
+        app:layout_constraintBottom_toBottomOf="@+id/pantry_units_label"
+        app:layout_constraintStart_toEndOf="@+id/pantry_units_label"
+        tools:ignore="LabelFor" />
+
+    <TextView
+        android:id="@+id/pantry_expiration_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="52dp"
+        android:text="Expiration"
+        android:textColor="#12553F"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/pantry_category_label"
+        app:layout_constraintTop_toBottomOf="@+id/pantry_category_label"
+        tools:ignore="HardcodedText" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

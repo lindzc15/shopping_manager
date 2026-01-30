@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">P3_LC</string>
+    <string-array name="spinner_options">
+        <item>All items</item>
+        <item>Low Quantity</item>
+        <item>Expired</item>
+    </string-array>
+    <string-array name="category_spinner_options">
+        <item>Beef</item>
+        <item>Breakfast</item>
+        <item>Chicken</item>
+        <item>Dessert</item>
+        <item>Goat</item>
+        <item>Lamb</item>
+        <item>Miscellaneous</item>
+        <item>Pasta</item>
+        <item>Pork</item>
+        <item>Seafood</item>
+        <item>Side</item>
+        <item>Starter</item>
+        <item>Vegan</item>
+        <item>Vegetarian</item>
+    </string-array>
+</resources>
